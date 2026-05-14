@@ -1,0 +1,54 @@
+<div class="container my-3">
+    <div class="card ">
+        <div class="text-center">
+            <h2>Register Yourself !! </h2>
+            <h5>Please enter your details !!</h5>
+        </div>
+        <form [formGroup]="signUpForm" (ngSubmit)="signup()" >
+            <div class="mb-2 mx-2" mx-2>
+                <label for="exampleInputPassword1" class="form-label">First Name</label>
+                <input type="text" formControlName="fname" class="form-control" id="exampleInputPassword1">
+              </div>
+              <div class="mb-2 mx-2">
+                <label for="exampleInputPassword1" class="form-label">Last Name</label>
+                <input type="text" formControlName="lname" class="form-control" id="exampleInputPassword1">
+              </div>
+              <div class="mb-2 mx-2">
+                <label for="exampleInputPassword1" class="form-label">Role</label>
+                <input type="text" formControlName="role" class="form-control" id="exampleInputPassword1">
+              </div>
+              <!-- <div class="mb-2 mx-2">
+                <label for="exampleInputPassword1" class="form-label">Status</label>
+                <input type="text" formControlName="status" class="form-control" id="exampleInputPassword1">
+              </div> -->
+              <div class="mb-2 mx-2">
+                <label for="exampleInputPassword1" class="form-label">Mobile Number</label>
+                <input type="text" formControlName="mobile" class="form-control" id="exampleInputPassword1">
+              </div>
+              
+              
+            <div class="mb-2 mx-2">
+              <label for="exampleInputEmail1" class="form-label">Email address</label>
+              <input type="email" formControlName="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+              <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+            </div>
+            <div class="mb-2 mx-2">
+              <label for="exampleInputPassword1" class="form-label">Password</label>
+              <input type="password" formControlName="password" class="form-control" id="exampleInputPassword1">
+            </div>
+        <div class="mb-2 mx-2"  >
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" formControlName="gender" type="radio" id="inlineCheckbox1" value="male"  name="gender">
+            <label class="form-check-label" for="inlineCheckbox1">Male</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" formControlName="gender"  type="radio" id="inlineCheckbox2" value="female" name="gender">
+            <label class="form-check-label" for="inlineCheckbox2">Female</label>
+          </div>
+        </div>
+            <button type="submit" class="btn btn-success">Register</button>
+            <button type="button" routerLink="/login" class="btn btn-primary mx-2">Click to Login</button>
+          </form>
+        
+    </div>
+</div>

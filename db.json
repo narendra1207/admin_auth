@@ -1,0 +1,74 @@
+{
+  "posts": [],
+  "signup": [
+    {
+      "fname": "Aishu",
+      "lname": "lodhi",
+      "mobile": "999999",
+      "role": "cricketer",
+      "isactive": true,
+      "email": "aishu@v.com",
+      "password": "123456",
+      "gender": "female",
+      "id": 1
+    },
+    {
+      "fname": "mithali",
+      "lname": "raj",
+      "mobile": "999999",
+      "role": "cricketer",
+      "isactive": true,
+      "email": "mithali@raj.com",
+      "password": "123456",
+      "gender": "female",
+      "id": 3
+    },
+    {
+      "fname": "emma ",
+      "lname": "watson",
+      "mobile": "3333333",
+      "role": "model",
+      "isactive": false,
+      "email": "emma@watson.com",
+      "password": "123456",
+      "gender": "female",
+      "id": 4
+    },
+    {
+      "fname": "harshada",
+      "lname": "harshada",
+      "mobile": "5555555",
+      "role": "developer",
+      "isactive": false,
+      "email": "harsha@chaudhary.com",
+      "password": "123456",
+      "gender": "female",
+      "id": 5
+    },
+    {
+      "fname": "abhi",
+      "lname": "shek",
+      "mobile": "8881212",
+      "role": "comedian",
+      "isactive": false,
+      "email": "abhi@comedian.com",
+      "password": "123456",
+      "gender": "male",
+      "id": 6
+    },
+    {
+      "fname": "nish",
+      "lname": "rare",
+      "mobile": "666666",
+      "role": "web",
+      "isactive": false,
+      "email": "nisha@web.com",
+      "password": "123456",
+      "gender": "female",
+      "id": 7
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
